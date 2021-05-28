@@ -3,9 +3,8 @@
 1. New account creation, login, logout, demo login
 
   * Users can signup, login, and logout.
-  * Users can use a demo login to try the site.
   * Users can't use certain features without logging in.
-  * Logged in/out users are directed to a landing page which displays animals available for foster.
+  * Logged in/out users are directed to a landing page which displays pets available for foster.
 
 2. Pets
 
